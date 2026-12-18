@@ -1,0 +1,20 @@
+{
+  "kind": "baseline",
+  "limit": 0,
+  "seed": 42,
+  "batch": 32,
+  "delta": 0.002,
+  "warmup": 1000,
+  "lr": 0.0005,
+  "smoothing": 0.1,
+  "hashes": {
+    "samples.jsonl": "cfd75b238b7641f7d77c8523b429802e7c18946e61be6b39104eb379fdefbec7",
+    "tokenizer.json": "04b01783b6867989d49364b2001bfa5105c5b5935dcd328206300d0c189eb936"
+  },
+  "parameters": 8100624,
+  "vocab_size": 10000,
+  "device": "cuda",
+  "torch": "2.9.1+cu128",
+  "epochs": 12,
+  "patience": 3
+}
